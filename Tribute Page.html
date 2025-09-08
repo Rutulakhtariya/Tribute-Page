@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tribute Page - Charles Babbage</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1f3c88, #5d8bf4);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+  }
+  .container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    animation: fadeIn 1.2s ease-in-out;
+  }
+  h1 {
+    text-align: center;
+    color: #1f3c88;
+    margin-bottom: 15px;
+  }
+  .image {
+    text-align: center;
+    margin: 20px 0;
+  }
+  .image img {
+    max-width: 65%;
+    height: auto;
+    border-radius: 12px;
+    transition: transform 0.3s;
+  }
+  .image img:hover {
+    transform: scale(1.05);
+  }
+  h2 {
+    color: #5d8bf4;
+    margin-top: 25px;
+  }
+  .bio {
+    line-height: 1.7;
+    font-size: 15px;
+  }
+  .bio ul {
+    margin-top: 10px;
+  }
+  .bio ul li {
+    margin-bottom: 8px;
+  }
+  .quote {
+    font-style: italic;
+    background: #f4f6ff;
+    border-left: 5px solid #1f3c88;
+    padding: 15px;
+    margin: 25px 0;
+    color: #444;
+    border-radius: 6px;
+  }
+  .quote p {
+    margin: 10px 0;
+  }
+  .timeline {
+    margin: 20px 0;
+    padding-left: 15px;
+  }
+  .timeline li {
+    margin: 10px 0;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #555;
+  }
+  .footer span {
+    color: #1f3c88;
+    font-weight: 600;
+  }
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Tribute to Charles Babbage</h1>
+  <div class="image">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhfq0qD8iD5FSGp0aKWge1kwoqVCx1QCR5ag&s" alt="Charles Babbage">
+  </div>
+  <div class="bio">
+    <h2>Biography</h2>
+    <p>Charles Babbage (1791–1871) was an English mathematician, inventor, and mechanical engineer, 
+      often regarded as the <b>“Father of the Computer.”</b> He was the first to conceptualize and design 
+      a programmable computing machine in the early 19th century, laying the foundation for modern computers.</p>
+
+    <h2>Major Achievements</h2>
+    <ul>
+      <li><b>Difference Engine (1822):</b> A mechanical calculator designed to perform accurate mathematical calculations.</li>
+      <li><b>Analytical Engine (1837):</b> The first design for a general-purpose programmable computer with input, memory, and output features.</li>
+      <li><b>Programming Concept:</b> Introduced punched cards for giving instructions, inspiring future computing.</li>
+      <li><b>Pioneer of Modern Computing:</b> Defined principles of the Control Unit, ALU, memory, and output devices.</li>
+      <li><b>Legacy:</b> His work inspired Ada Lovelace, the world’s first computer programmer, and shaped the foundation of modern computing.</li>
+    </ul>
+  </div>
+
+  <h2>Life Timeline</h2>
+  <ul class="timeline">
+    <li><b>1791:</b> Born in London, England.</li>
+    <li><b>1822:</b> Designed the Difference Engine, a mechanical calculator.</li>
+    <li><b>1837:</b> Proposed the Analytical Engine, considered the first programmable computer design.</li>
+    <li><b>1842:</b> Worked with Ada Lovelace, who created the first computer algorithm.</li>
+    <li><b>1871:</b> Passed away in London, leaving behind revolutionary ideas that influenced modern computing.</li>
+  </ul>
+
+  <h2>Legacy & Influence</h2>
+  <p>Babbage’s vision went far beyond his time. Though his machines were never fully built in his lifetime, 
+  his concepts of memory, input, output, and programming are directly reflected in today’s computers. 
+  He is celebrated as a pioneer who bridged mathematics, engineering, and innovation. His collaboration 
+  with Ada Lovelace marked the birth of computer programming, making him a central figure in both 
+  computer science and history.</p>
+
+  <div class="quote">
+    <p>“Errors using inadequate data are much less than those using no data at all.” – Charles Babbage</p>
+    <p>“Charles Babbage, the Father of the Computer, imagined machines that could do the work of thought itself.”</p>
+  </div>
+  <div class="footer">
+    <p>Tribute created by <span>Rutu</span></p>
+  </div>
+</div>
+</body>
+</html>
+
